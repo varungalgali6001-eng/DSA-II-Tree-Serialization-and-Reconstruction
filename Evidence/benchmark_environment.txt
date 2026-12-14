@@ -1,0 +1,15 @@
+OS: Debian GNU/Linux 13, Linux x86_64
+CPU reported by host: AMD EPYC 7763 64-Core Processor
+Compiler: GCC 14.2.0 (Debian 14.2.0-19)
+Build: g++ -std=c++17 -O2 -DNDEBUG -Wall -Wextra -Wpedantic -Werror
+Execution: one process and thread, shared Linux execution environment
+Clock: std::chrono::steady_clock, recorded in microseconds
+Run date: 4 December 2026
+Datasets: complete, left chain and right chain; each with 127, 1,023, 8,191 and 65,535 nodes
+Values: consecutive integers starting at zero; fixtures linked independently of either encoder
+Trials: one instrumented warm-up and nine timed decodes per shape, size and codec
+Order: markers first in odd trials, traversal pair first in even trials
+Timed: parse the already-built wire message, allocate, validate and construct the output tree
+Outside timer: fixtures, encoding, benchmark metrics, oracle, output destruction and CSV writes
+Correctness: full breadth-first comparison of corresponding child links and node values
+Reported memory proxies: peak explicit pending-stack occupancy and inorder index entries

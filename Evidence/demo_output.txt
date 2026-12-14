@@ -1,0 +1,4 @@
+Preorder with null markers: 8 3 # 6 # # 10 # #
+Preorder and inorder:      8 3 6 10|3 6 8 10
+Rebuilt marker tree (BFS): 8 3 10 # 6
+Rebuilt pair tree (BFS):   8 3 10 # 6

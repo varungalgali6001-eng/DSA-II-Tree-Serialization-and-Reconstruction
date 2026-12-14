@@ -1,0 +1,28 @@
+PASS  empty  | BFS #
+PASS  one node  | BFS 42
+PASS  branching  | BFS 8 3 10 # 6
+PASS  left skew  | BFS 0 1 # 2
+PASS  right skew  | BFS 0 # 1 # 2
+PASS  signed limits  | BFS 0 -2147483648 2147483647
+PASS  duplicate left  | BFS 7 7
+PASS  duplicate right  | BFS 7 # 7
+PASS  ASCII whitespace in both formats
+PASS  missing root token  | tree ended with unfilled slots
+PASS  truncated  | tree ended with unfilled slots
+PASS  extra token  | extra token after tree
+PASS  overflow  | invalid signed 32-bit integer
+PASS  underflow  | invalid signed 32-bit integer
+PASS  partial integer  | invalid signed 32-bit integer
+PASS  missing separator  | expected one pair separator
+PASS  repeated separator  | expected one pair separator
+PASS  duplicate inorder  | duplicate inorder value
+PASS  duplicate preorder  | preorder root outside its inorder range
+PASS  unequal sets  | preorder root outside its inorder range
+PASS  inconsistent order  | preorder root outside its inorder range
+PASS  short preorder  | preorder ended with unfilled ranges
+PASS  long preorder  | extra preorder value
+PASS  invalid inorder token  | invalid signed 32-bit integer
+PASS  100,000-node left chain in both formats
+PASS  rejection at 100,001 node tokens in both formats
+PASS  byte cap boundary in both formats
+SUMMARY  27/27 test groups passed
